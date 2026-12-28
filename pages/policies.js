@@ -14,7 +14,7 @@ export default function Policies() {
                     <p>In essence, be respectful and be kind.</p>
                 </div>
 
-                <div style={{display: "none"}}>
+                <div>
                     <div className='mt-8 prompt'><b>PACBI STATEMENT</b></div>
                     <div className='mt-4'>
                         <p>We endorse the Palestinian Campaign for the Academic and Cultural Boycott of Israel (<Link target="_blank" href="https://bdsmovement.net/pacbi/cultural-boycott-guidelines">PACBI</Link>) and pledge to boycott all institutions and funders complicit in the Israeli occupation and genocide.</p>
